@@ -1,29 +1,30 @@
-- [Description of *Recent Mexican Election Vote Returns* repository<a id="org3f44fc7"></a>](#orgaffcf49)
-- [How to cite the data](#orgfe66227)
-- [Description paper<a id="org318b47a"></a>](#orgab11280)
-- [File naming conventions](#org2483d40)
-- [Files in the repository](#org2753243)
-  - [Municipal office election returns](#org430d58f)
-    - [Non-fused ballots (Chihuahua and Nayarit)](#org9ca6845)
-    - [**Inspect data online** in Google sheets](#org991bb70)
-  - [Congressional election returns](#orge5a23c6)
-  - [Presidential election returns](#orgd3c662e)
-  - [Gubernatorial election returns](#org18e932e)
-  - [Other](#orgbd48808)
-- [Historical party performance statistics](#org9829813)
-  - [Backwards predictions](#orge52f1de)
-- [Codebook<a id="orga6cbb98"></a>](#org0b32f90)
-  - [Unit IDs](#org41aafa4)
-  - [Temporal IDs](#org7ccbf0f)
-  - [Voting](#org8760af4)
-  - [Historical performance](#orgee319fc)
-  - [Candidates and incumbents](#org1df54c6)
-  - [Other](#org85be905)
-- [Coding procedure for the incumbent's status<a id="orgf76e174"></a>](#org722b983)
-- [Procedimiento para codificar el estatus del ocupante<a id="org4250792"></a>](#org991a57f)
-- [Basic instructions to inspect data online:<a id="org7eec210"></a>](#org7871ba5)
-- [Sources](#org390d7ea)
-- [Acknowledgements](#orgb4f45bc)
+- [Description of *Recent Mexican Election Vote Returns* repository<a id="org783cac1"></a>](#org3d3dcf5)
+- [How to cite the data](#org9dcccb0)
+- [Description paper<a id="org52d822a"></a>](#orgc2155fb)
+- [Easy access to the datasets in the description paper](#orgaa21568)
+- [File naming conventions](#org495767d)
+- [Files in the repository](#org20a5bc5)
+  - [Municipal office election returns](#org9cb0e43)
+    - [Non-fused ballots (Chihuahua and Nayarit)](#org015e4ab)
+    - [**Inspect data online** in Google sheets](#org8193b84)
+  - [Congressional election returns](#org388df7e)
+  - [Presidential election returns](#org765c914)
+  - [Gubernatorial election returns](#org124eea3)
+  - [Other](#orge78c21a)
+- [Historical party performance statistics](#org905b942)
+  - [Backwards predictions](#org7ec19ac)
+- [Codebook<a id="orgd2ad4dc"></a>](#org88a237a)
+  - [Unit IDs](#org115ca8b)
+  - [Temporal IDs](#orgacecc98)
+  - [Voting](#org76aeb99)
+  - [Historical performance](#org20e8724)
+  - [Candidates and incumbents](#org20f6281)
+  - [Other](#org912f481)
+- [Coding procedure for the incumbent's status<a id="orgdb7ef89"></a>](#org5c3cc31)
+- [Procedimiento para codificar el estatus del ocupante<a id="org94d0269"></a>](#org8a73d64)
+- [Basic instructions to inspect data online:<a id="org52250dc"></a>](#org9f4c9c2)
+- [Sources](#orge75078c)
+- [Acknowledgements](#org60394fa)
 
 Last revision: 2026-11-13
 
@@ -31,9 +32,9 @@ Last revision: 2026-11-13
 
 <h2> Recent news </h2>
 
-<sup><sub>2026-11-11</sub></sup> Finalized the **research note** describing the **municipal elections** in this repo [here](#org318b47a).
+<sup><sub>2026-11-11</sub></sup> Finalized the **research note** describing the **municipal elections** in this repo [here](#org52d822a).
 
-<sup><sub>2026-10-20</sub></sup> A large number of runner-up candidates have been added in the incumbents file by Irene García Gutiérrez and Camila Buenfil Meléndez. Thank you!
+<sup><sub>2026-10-20</sub></sup> A large batch of runner-up candidates have been added in the incumbents file by Irene García Gutiérrez and Camila Buenfil Meléndez. ¡Muchas gracias!
 
 <sup><sub>2023-03-10</sub></sup> **Inspect election returns online in Google sheets [here](https://emagar.github.io/view-in-gSheets/) (Beta)**
 
@@ -42,21 +43,20 @@ Last revision: 2026-11-13
 ---
 
 
-<a id="orgaffcf49"></a>
+<a id="org3d3dcf5"></a>
 
-# Description of *Recent Mexican Election Vote Returns* repository<a id="org3f44fc7"></a>
+# Description of *Recent Mexican Election Vote Returns* repository<a id="org783cac1"></a>
 
 -   Author: Eric Magar
 -   Location <https://github.com/emagar/elecRetrns>
 -   Email: emagar at itam dot mx
--   Citation for the data: see 'About' on the repository landing page
 
 The repository contains voting data for recent Mexican elections for certain offices at different levels of aggregation. Data has been compiled from many sources. More recent years tend to be coded from official vote returns. Earlier elections tend to be from secondary sources (see Souces section). Data includes district-level federal deputy vote returns since 1979 and district-level presidential vote returns since 2006; and municipality-level municipal president vote returns (except in the state of Nayarit, votes cast for municipal president also elect a municipal council in a fused ballot).
 
 *Important note:* older incarnations of this repository contain LFS (Large File System) files. Make sure to install [LFS](https://git-lfs.github.com/) in your machine before checking out older commits of the repository.
 
 
-<a id="orgfe66227"></a>
+<a id="org9dcccb0"></a>
 
 # How to cite the data
 
@@ -75,16 +75,21 @@ This repository is under the [MIT license](https://pitt.libguides.com/openlicens
 ```
 
 
-<a id="orgab11280"></a>
+<a id="orgc2155fb"></a>
 
-# Description paper<a id="org318b47a"></a>
+# Description paper<a id="org52d822a"></a>
 
 A research note describing the municipal portion of the data (with general relevance to other data in the repository) can be found [here](./papers/data-descriptives/deep-description-08.pdf).
 
-And [this](https://emagar.github.io/municipio-repo/) web page now offers direct links to the files from this repository that are discussed in the research note.
+
+<a id="orgaa21568"></a>
+
+# Easy access to the datasets in the description paper
+
+This [web page](https://emagar.github.io/municipio-repo/) offers **direct links** to the files in this repository that are discussed in the research note. This is convenient if you are interested in the municipal election data.
 
 
-<a id="org2483d40"></a>
+<a id="org495767d"></a>
 
 # File naming conventions
 
@@ -93,12 +98,12 @@ In general, file names identify the office elected (i.e., **df**, **se**, **pr**
 So, for example `aymu1970-on.csv` are *ayuntamiento* votes at the municipio level since 1970.
 
 
-<a id="org2753243"></a>
+<a id="org20a5bc5"></a>
 
 # Files in the repository
 
 
-<a id="org430d58f"></a>
+<a id="org9cb0e43"></a>
 
 ## Municipal office election returns
 
@@ -113,10 +118,10 @@ Two versions of municipal election returns are included: one with votes reported
 -   [`data/aymu1970-on.coalAgg.csv`](./data/aymu1970-on.coalAgg.csv) = *ayuntamiento* election returns, coalition votes aggregated by candidate.
 -   [`data/aymu1970-on.coalSplit.csv`](./data/aymu1970-on.coalSplit.csv) = *ayuntamiento* election returns, coalition votes split among parties where source permits.
 -   [`data/aymu1989-on.incumbents.csv`](./data/aymu1989-on.incumbents.csv) = names of elected municipal officers (*presidente municipal* only) since 1989. Includes reelection status since 2018.
--   [`data/aymu1989-on.concurrence.csv`](./data/aymu1989-on.concurrence.csv) = indicators of municipal election concurrence with a gubernatorial, a state assembly, a presidential, or a congressional race since 1989.<a id="org2edcaee"></a>
+-   [`data/aymu1989-on.concurrence.csv`](./data/aymu1989-on.concurrence.csv) = indicators of municipal election concurrence with a gubernatorial, a state assembly, a presidential, or a congressional race since 1989.<a id="orgcedac48"></a>
 
 
-<a id="org9ca6845"></a>
+<a id="org015e4ab"></a>
 
 ### Non-fused ballots (Chihuahua and Nayarit)
 
@@ -125,18 +130,18 @@ Two versions of municipal election returns are included: one with votes reported
 -   [`data/ay-nonfused/ayde2008-on-Nayarit-regid.coalSplit.csv`](./data/ay-nonfused/ayde2008-on-Nayarit-regid.coalSplit.csv) = Nayarit's municipal demarcaciones vote returns since 2008, coalition votes split among parties where source permits.
 
 
-<a id="org991bb70"></a>
+<a id="org8193b84"></a>
 
 ### **Inspect data online** in Google sheets
 
-Basic instructions [here](#org7eec210); data split by approximate decades or groups of states to comply with spreadsheet size limits (400k cells); files have identical columns to ease appending one another off Google drive:
+Basic instructions [here](#org52250dc); data split by approximate decades or groups of states to comply with spreadsheet size limits (400k cells); files have identical columns to ease appending one another off Google drive:
 
 -   `*.coalAgg` versions: [1970s](https://docs.google.com/spreadsheets/d/10DjanWnuvGUqO8AFDb3yky8Pa7ciMhf_MbthCmKCloI/copy) [1980s](https://docs.google.com/spreadsheets/d/1hqAyWaewUKwA-CKgXgcg-p4aqPQxmuTbxmcKSQgjfDE/copy) [1990s](https://docs.google.com/spreadsheets/d/1nwEO4u4ddn4kGlHUM9dc-ueD6L7IXXkLNHRBDPrB9Nk/copy) [2000s](https://docs.google.com/spreadsheets/d/1WBmHm1yqgXO6qjj8czROZNcZNS_G82Z-UT0vtTxSVFI/copy) [2010s](https://docs.google.com/spreadsheets/d/1TgdTRdN5wqLPdV4j2CvvhvsXbFnMFMSho653XQHQsNs/copy) [2020s](https://docs.google.com/spreadsheets/d/1jXzjWBfQrpFTHahXDW9i3nyFL0bjYqSeIMwS-CGA3KQ/copy) [Nayarit](https://docs.google.com/spreadsheets/d/1buoVi7UlVPoApm7nan-ixb3ts8Sraj_V86mK-3UeH3w/copy)
 -   `*.coalSplit` versions : [1970s](https://docs.google.com/spreadsheets/d/10xIcX83xTi-YI1PmdmdpTGpItBtwndOZILZZugdMpVo/copy) [1980s](https://docs.google.com/spreadsheets/d/1yqCFBtr8Z2sCya7CT9LMPifU_kA4wlqSTLjrW-KiALc/copy) [1990s](https://docs.google.com/spreadsheets/d/1rE5KHwvuVglV0rLI70P4PgtOmWSiUGtS92G4QbN4zz0/copy) [2000s](https://docs.google.com/spreadsheets/d/1GgG7SSeJptJ-uGmIgBck3mniL2HR1gn6efebBMlEpXQ/copy) [2010s](https://docs.google.com/spreadsheets/d/1nKyNzZuLyDWxqIfC6MiRDmvzligGQ2v_YrqppcEVa1Q/copy) [2020s](https://docs.google.com/spreadsheets/d/1xg9GvjPzOq7TxxkkebMGuOBz50WU_RVEaadLsIWRWHU/copy) [Nayarit](https://docs.google.com/spreadsheets/d/1C2OvOsSBaOqMOj1KEV6F2dgq0fGBwLJJYSnvBKpmTkM/copy)
 -   `incumbents`: [Aguascalientes (1)&#x2013;Jalisco (14)](https://docs.google.com/spreadsheets/d/1_yNb-5TEvPkCupy1AvUwLL79emfLQfI6J00pfx97Ir4/copy) [México (15)&#x2013;Puebla (21)](https://docs.google.com/spreadsheets/d/1lgJJ2f8O_MHe18q3OekRylgxOXpKGrcm6ABQPVhmlf4/copy) [Querétaro (22)&#x2013;Zacatecas (32)](https://docs.google.com/spreadsheets/d/1ZabVHORN0uOU8AX7bZGiQY1JEhncG6SodLfn6DXW4zQ/copy)
 
 
-<a id="orge5a23c6"></a>
+<a id="org388df7e"></a>
 
 ## Congressional election returns
 
@@ -149,13 +154,13 @@ Congressional election data updated to 2021. A mixed majority system is in place
 -   [`data/dfdf1997-on.incumbents.csv`](./data/dfdf1979-on.coalSplit.csv) = names of elected federal deputies (SMD tier only) since 1997. Includes reelection status since 2021.
 -   [`data/dfdf2006-on-candidates.csv`](./data/dfdf2006-on-candidates.csv) = names of all federal deputy candidates in districts and party lists since 2006.
 -   [`data/seed2012-on.candidates.csv`](./data/seed2012-on.candidates.csv) = names of all senatorial candidates in states and party lists since 2012.
--   **Inspect the data above online** in Google sheets (basic instructions [here](#org7eec210)):
+-   **Inspect the data above online** in Google sheets (basic instructions [here](#org52250dc)):
     -   [`coalAgg`](https://docs.google.com/spreadsheets/d/1cUfi1BlpVVeBKo-vI2lbQAwtUGpGFlGAqcdHZ01BtRo/copy) version
     -   [`coalSplit`](https://docs.google.com/spreadsheets/d/1c57io0aooj54elYxw2Ya0QO1_tRWd-QWadKYCLU3CiA/copy) version
     -   [`incumbents`](https://docs.google.com/spreadsheets/d/1r6BER0cmm4MNwNiy7ZdAwALzQn9QiEGg_9TfALumbPU/copy)
 
 
-<a id="orgd3c662e"></a>
+<a id="org765c914"></a>
 
 ## Presidential election returns
 
@@ -167,7 +172,7 @@ Presidential election data updated to 2018. Presidents elected by plurality in a
 -   [`data/pred1964-on.csv`](./data/pred1964-on.csv)
 
 
-<a id="org18e932e"></a>
+<a id="org124eea3"></a>
 
 ## Gubernatorial election returns
 
@@ -177,17 +182,17 @@ Presidential election data updated to 2018. Presidents elected by plurality in a
 -   [`data/goed1970-on.incumbents.csv`](./data/goed1970-on.incumbents.csv) = elected governors since 1970, updated to 2022.
 
 
-<a id="orgbd48808"></a>
+<a id="orge78c21a"></a>
 
 ## Other
 
 -   [`code/extract-state-yr-mu-returns.r`](./code/extract-state-yr-mu-returns.r) = script exports municipal coalition-aggregates election returns. Select one state and year to get csv file with votes received by each party across municipalities grouped in one column each.
 -   [`datosBrutos/`](./datosBrutos/) = directory containing selected primary sources. Files for state elections were kept out from the repository due to sizes exceeding github's limit&#x2026; [e-mail me](mailto:emagar@itam.mx) if you need any of these.
 
-[<sub>Back to top</sub>](#org3f44fc7)
+[<sub>Back to top</sub>](#org783cac1)
 
 
-<a id="org9829813"></a>
+<a id="org905b942"></a>
 
 # Historical party performance statistics
 
@@ -200,7 +205,7 @@ Measures of recent electoral history, that [this blog entry](https://emagar.gith
 | Sección electoral | [csv](./data/v-hats-etc/sec/dipfed-seccion-vhat-2009.csv)                                                                                                    | [csv](./data/v-hats-etc/sec/dipfed-seccion-vhat-2012.csv)                                                                                                    | [csv](./data/v-hats-etc/sec/dipfed-seccion-vhat-2015.csv)                                                                                                    | [csv](./data/v-hats-etc/sec/dipfed-seccion-vhat-2018.csv)                                                                                                    | [csv](./data/v-hats-etc/sec/dipfed-seccion-vhat-2021.csv)                                                                                                    | [csv](./data/v-hats-etc/sec/dipfed-seccion-vhat-2024.csv)                                                                                                    |
 
 
-<a id="orge52f1de"></a>
+<a id="org7ec19ac"></a>
 
 ## Backwards predictions
 
@@ -212,17 +217,17 @@ Vote returns prior to 1991 are unavailable at lower units of aggregation. Pre-20
 | Municipio         | [csv](./data/v-hats-etc/mun/dipfed-municipio-vhat-19.csv) [view](https://docs.google.com/spreadsheets/d/1kKC6rnp9rgXTv6aEQSvvGT9NY5J3J6D1UtNiJOwEJgo/copy) | [csv](./data/v-hats-etc/mun/dipfed-municipio-vhat-19.csv) [view](https://docs.google.com/spreadsheets/d/1JrjGS1pZ0CrDcjFd23RUTMdosOwWce568ra2E1pQxu4/copy) | [csv](./data/v-hats-etc/mun/dipfed-municipio-vhat-19.csv) [view](https://docs.google.com/spreadsheets/d/1Y01BdrOr15ei2pDeGrXtTEz6nqP6IS-USvoiZLoXWqk/copy) | [csv](./data/v-hats-etc/mun/dipfed-municipio-vhat-19.csv) [view](https://docs.google.com/spreadsheets/d/1ulwgVYCbgQeC_5FuXCYkilP6yfpPc69NR_gZpXf6QEM/copy) | [csv](./data/v-hats-etc/mun/dipfed-municipio-vhat-20.csv) [view](https://docs.google.com/spreadsheets/d/1M90-ZuW3SRnqxfRjboeWWvU2wt-YPnlp7nT4n7fM6zI/copy) | [csv](./data/v-hats-etc/mun/dipfed-municipio-vhat-20.csv) [view](https://docs.google.com/spreadsheets/d/1ky0Eris0cU3OaEA35kQPhjEsR_kxilWnx-iEun8D06M/copy) | [csv](./data/v-hats-etc/mun/dipfed-municipio-vhat-20.csv) [view](https://docs.google.com/spreadsheets/d/1HfzYxOxRcFfVgJivvX7nYeaiMbILM7ePAGSbL_jcv74/copy) |
 | Sección electoral |                                                                                                                                                            | [csv](./data/v-hats-etc/sec/dipfed-seccion-vhat-19.csv)                                                                                                    | [csv](./data/v-hats-etc/sec/dipfed-seccion-vhat-19.csv)                                                                                                    | [csv](./data/v-hats-etc/sec/dipfed-seccion-vhat-19.csv)                                                                                                    | [csv](./data/v-hats-etc/sec/dipfed-seccion-vhat-20.csv)                                                                                                    | [csv](./data/v-hats-etc/sec/dipfed-seccion-vhat-20.csv)                                                                                                    | [csv](./data/v-hats-etc/sec/dipfed-seccion-vhat-20.csv)                                                                                                    |
 
-[<sub>Back to top</sub>](#org3f44fc7)
+[<sub>Back to top</sub>](#org783cac1)
 
 
-<a id="org0b32f90"></a>
+<a id="org88a237a"></a>
 
-# Codebook<a id="orga6cbb98"></a>
+# Codebook<a id="orgd2ad4dc"></a>
 
 Most variables are included in all files. Refer here for guidance. Printable codebook [here](./codebook-flier.pdf).
 
 
-<a id="org41aafa4"></a>
+<a id="org115ca8b"></a>
 
 ## Unit IDs
 
@@ -240,7 +245,7 @@ Most variables are included in all files. Refer here for guidance. Printable cod
 -   *latitude*, *longitude* = coordinates indicating a polling booths's north&#x2013;south and east&#x2013;west position in a map. Available for federal casilla-level returns in the 2006, 2009, 2015, and 2018 elections.
 
 
-<a id="org7ccbf0f"></a>
+<a id="orgacecc98"></a>
 
 ## Temporal IDs
 
@@ -254,7 +259,7 @@ Most variables are included in all files. Refer here for guidance. Printable cod
 -   *dconcdf* = indicates concurrence of the unit's election with a congressional election.
 
 
-<a id="org8760af4"></a>
+<a id="org76aeb99"></a>
 
 ## Voting
 
@@ -274,7 +279,7 @@ Most variables are included in all files. Refer here for guidance. Printable cod
 -   *dfake* = indicates an attempt to complete missing hegemonic era races (mostly in the 1960s and 70s) for the purpose of computing vote lags, made up of press reports and best guesses about what happened in the state's race.
 
 
-<a id="orgee319fc"></a>
+<a id="org20e8724"></a>
 
 ## Historical performance
 
@@ -286,7 +291,7 @@ Most variables are included in all files. Refer here for guidance. Printable cod
 -   *dbackward* = dummy equal 1 if prediction with autoregressive model performed backwards, 0 otherwise.
 
 
-<a id="org1df54c6"></a>
+<a id="org20f6281"></a>
 
 ## Candidates and incumbents
 
@@ -296,7 +301,7 @@ Most variables are included in all files. Refer here for guidance. Printable cod
 -   *part.2nd* = runner-up party or coalition.
 -   *mg* = winner's margin = winner's vote share minus runner-up's vote share.
 -   *dmujer* = dummy equal 1 if candidate/incumbent is a woman, 0 otherwise.
--   *race.after* = incumbent's status in the next consecutive race. See [this](#orgf76e174) for categories and coding procedure ([aquí](#org4250792) la versión en castellano del procedimiento codificador).
+-   *race.after* = incumbent's status in the next consecutive race. See [this](#orgdb7ef89) for categories and coding procedure ([aquí](#org94d0269) la versión en castellano del procedimiento codificador).
 -   *dreran* = dummy equal 1 if incumbent ran again in the next consecutive race for the same office.
 -   *dreelected* = dummy equal 1 if incumbent won the next consecutive race for the same office.
 -   *dcarta* = dummy equal 1 if member of Congress filed a letter of intent with the chamber's Junta to run for office again; 0 otherwise. Inapplicable before 2018. See [this](http://eleccionconsecutiva.diputados.gob.mx/contendientes).
@@ -307,19 +312,19 @@ Most variables are included in all files. Refer here for guidance. Printable cod
 -   *inc.part.after* = if an incumbent was on the ballot in the race immediately after the current observation, this reports its electoral party or coalition.
 
 
-<a id="org85be905"></a>
+<a id="org912f481"></a>
 
 ## Other
 
 -   *nota* = observations possibly relevant for analysis.
 -   *fuente*, *source* = sources.
 
-[<sub>Back to top</sub>](#org3f44fc7)
+[<sub>Back to top</sub>](#org783cac1)
 
 
-<a id="org722b983"></a>
+<a id="org5c3cc31"></a>
 
-# Coding procedure for the incumbent's status<a id="orgf76e174"></a>
+# Coding procedure for the incumbent's status<a id="orgdb7ef89"></a>
 
 In files `data/aymu1985-on.incumbents.csv` and `data/dfdf1997-on.incumbents.csv`, variable *race.after* reports what occured at the end of the incumbent's term. It takes one of the following categories:
 
@@ -337,12 +342,12 @@ In categories other than the first two above, a suffix may be present:
 -   Suffix '-p-lost' indicates that the party lost the subsequent race (or, in case of incumbents elected by a multi-party coalition, that none of them won or was part of the winning coalition).
 -   Suffix '-p-won' indicates that the party won the subsequent race (or, in case of incumbents elected by a multi-party coalition, that one of them won or at least one of them was in the winning coalition).
 
-[<sub>Back to top</sub>](#org3f44fc7)
+[<sub>Back to top</sub>](#org783cac1)
 
 
-<a id="org991a57f"></a>
+<a id="org8a73d64"></a>
 
-# Procedimiento para codificar el estatus del ocupante<a id="org4250792"></a>
+# Procedimiento para codificar el estatus del ocupante<a id="org94d0269"></a>
 
 En el archivo `data/aymu1985-on.incumbents.csv`, la variable *race.after* indica el estatus del ocupante en la elección subsecuente. El estatus puede ser una de las categorías siguientes:
 
@@ -360,12 +365,12 @@ En las categorías 3 en adelante, un sufijo puede estar presente:
 -   El sufijo '-p-lost' indica que el partido perdió la elección subsecuente (o, para ocupantes electos por una coalición multi-partidista, que ninguno de esos partidos ganó o fue parte de la coalición ganadora).
 -   El sufijo '-p-won' indica que el partido ganó la elección subsecuente (o, para ocupantes electos por una coalición multi-partidista, que uno de esos partidos ganó o que por lo menos uno fue parte de la coalición ganadora).
 
-[<sub>Back to top</sub>](#org3f44fc7)
+[<sub>Back to top</sub>](#org783cac1)
 
 
-<a id="org7871ba5"></a>
+<a id="org9f4c9c2"></a>
 
-# Basic instructions to inspect data online:<a id="org7eec210"></a>
+# Basic instructions to inspect data online:<a id="org52250dc"></a>
 
 You can open election returns in online spreadsheet form.
 
@@ -373,10 +378,10 @@ a. To use this feature, you must first log into a Google account. Then click the
 
 b. If you wish to manipulate the data (eg. re-sorting rows by year or keeping a subset of the observations only), or save the file to your hard drive, you must unlink the data from the repository. To do this type CTRL+A (ie., select all) then CTRL+SHIFT+V (ie., paste values only).
 
-c. Linked data updates about every hour. If a refresh were needed sooner, erase the function in cell A1 and undo the change. [<sub>Back to top</sub>](#org3f44fc7)
+c. Linked data updates about every hour. If a refresh were needed sooner, erase the function in cell A1 and undo the change. [<sub>Back to top</sub>](#org783cac1)
 
 
-<a id="org390d7ea"></a>
+<a id="orge75078c"></a>
 
 # Sources
 
@@ -393,7 +398,7 @@ Work in progress. Below is a list of key sources used to construct data bases ov
 -   *Fuente* = \`Sonnleitner2012'
 
 
-<a id="orgb4f45bc"></a>
+<a id="org60394fa"></a>
 
 # Acknowledgements
 
@@ -429,4 +434,4 @@ Many students over the years have provided research assistance, retrieving and s
 -   [Vidal Mendoza Tinoco](https://github.com/VidalTinoco)
 -   Viridiana Ríos
 
-[<sub>Back to top</sub>](#org3f44fc7)
+[<sub>Back to top</sub>](#org783cac1)

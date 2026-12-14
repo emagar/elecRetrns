@@ -10,7 +10,7 @@ Recent news
 
 <sup><sub>2026-11-11</sub></sup> Finalized the *research note* describing the *municipal elections* in this repo [[paper][here]]. 
 
-<sup><sub>2026-10-20</sub></sup> A large number of runner-up candidates have been added in the incumbents file by Irene García Gutiérrez and Camila Buenfil Meléndez. Thank you!  
+<sup><sub>2026-10-20</sub></sup> A large batch of runner-up candidates have been added in the incumbents file by Irene García Gutiérrez and Camila Buenfil Meléndez. ¡Muchas gracias!  
 
 # <sup><sub>2026-07-30</sub></sup> New file added: Tlaxcala's presidencias de comunidad elections (pseudo-regidores elected in SMDs) since 2013 [[./data/ay-nonfused/tla-pres-com-2013-on.csv][here]]. 
 # <sup><sub>2025-12-06</sub></sup> New file added: municipal election *concurrence* with other races since 1989 [[conc][here]].
@@ -43,7 +43,7 @@ Recent news
 - Author: Eric Magar
 - Location https://github.com/emagar/elecRetrns
 - Email: emagar at itam dot mx
-- Citation for the data: see 'About' on the repository landing page
+# - Citation for the data: see 'About' on the repository landing page
 The repository contains voting data for recent Mexican elections for certain offices at different levels of aggregation. Data has been compiled from many sources. More recent years tend to be coded from official vote returns. Earlier elections tend to be from secondary sources (see Souces section). Data includes district-level federal deputy vote returns since 1979 and district-level presidential vote returns since 2006; and municipality-level municipal president vote returns (except in the state of Nayarit, votes cast for municipal president also elect a municipal council in a fused ballot). 
 
 /Important note:/ older incarnations of this repository contain LFS (Large File System) files. Make sure to install [[https://git-lfs.github.com/][LFS]] in your machine before checking out older commits of the repository.
@@ -63,8 +63,8 @@ This repository is under the [[https://pitt.libguides.com/openlicensing/MIT][MIT
 # is Eric Magar (2018) Recent Mexican election vote returns repository, [[https://github.com/emagar/elecReturns]].
 * Description paper<<paper>>
 A research note describing the municipal portion of the data (with general relevance to other data in the repository) can be found [[./papers/data-descriptives/deep-description-08.pdf][here]].
-
-And [[https://emagar.github.io/municipio-repo/][this]] web page now offers direct links to the files from this repository that are discussed in the research note.    
+* Easy access to the datasets in the description paper
+This [[https://emagar.github.io/municipio-repo/][web page]] offers *direct links* to the files in this repository that are discussed in the research note. This is convenient if you are interested in the municipal election data.     
 * File naming conventions
 In general, file names identify the office elected (i.e., *df*, *se*, *pr*, *dl*, *go*, *ay* for /diputados federales/, /senadores/, /presidente/, /diputados locales/, /gobernador/, and /ayuntamiento/, respectively), followed by the unit of observation (i.e., *ed*, *df*, *dl*, *mu*, *de*, *se*, *ca* for /estado/, /distrito federal/, /distrito local/, /municipio/, /demarcación/, /sección electoral/, and /casilla/, respectively), then the years included.
 
