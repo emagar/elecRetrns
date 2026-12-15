@@ -45,22 +45,22 @@ ds <- ds[ds$yr>1978,]
 ## drop un-analyzable obs for good ##
 #####################################
 d <- dr
-sel.r <- grep("cancelled", d$status); d <- d[-sel.r,]
-sel.r <- grep("to-runoff", d$status); d <- d[-sel.r,]
-sel.r <- grep("missing|appointed|litigio", d$status); d <- d[-sel.r,]
-sel.r <- grep("proj", d$status); d <- d[-sel.r,] ## drop missing cases projected from df for lags
+sel.r <- grep("cancelled", d$status); if (length(sel.r)>0) d <- d[-sel.r,]
+sel.r <- grep("to-runoff", d$status); if (length(sel.r)>0) d <- d[-sel.r,]
+sel.r <- grep("missing|appointed|litigio", d$status); if (length(sel.r)>0) d <- d[-sel.r,]
+sel.r <- grep("proj", d$status); if (length(sel.r)>0) d <- seld[-sel.r,] ## drop missing cases projected from df for lags
 d -> dr
 d <- da
-sel.r <- grep("cancelled", d$status); d <- d[-sel.r,]
-sel.r <- grep("to-runoff", d$status); d <- d[-sel.r,]
-sel.r <- grep("missing|appointed|litigio", d$status); d <- d[-sel.r,]
-sel.r <- grep("proj", d$status); d <- d[-sel.r,] ## drop missing cases projected from df for lags
+sel.r <- grep("cancelled", d$status); if (length(sel.r)>0) d <- d[-sel.r,]
+sel.r <- grep("to-runoff", d$status); if (length(sel.r)>0) d <- d[-sel.r,]
+sel.r <- grep("missing|appointed|litigio", d$status); if (length(sel.r)>0) d <- d[-sel.r,]
+sel.r <- grep("proj", d$status); if (length(sel.r)>0) d <- d[-sel.r,] ## drop missing cases projected from df for lags
 d -> da
 d <- ds
-sel.r <- grep("cancelled", d$status); d <- d[-sel.r,]
-sel.r <- grep("to-runoff", d$status); d <- d[-sel.r,]
-sel.r <- grep("missing|appointed|litigio", d$status); d <- d[-sel.r,]
-sel.r <- grep("proj", d$status); d <- d[-sel.r,] ## drop missing cases projected from df for lags
+sel.r <- grep("cancelled", d$status); if (length(sel.r)>0) d <- d[-sel.r,]
+sel.r <- grep("to-runoff", d$status); if (length(sel.r)>0) d <- d[-sel.r,]
+sel.r <- grep("missing|appointed|litigio", d$status); if (length(sel.r)>0) d <- d[-sel.r,]
+sel.r <- grep("proj", d$status); if (length(sel.r)>0) d <- d[-sel.r,] ## drop missing cases projected from df for lags
 d -> ds
 ##
 ##################################################################################
@@ -225,6 +225,7 @@ d$coal.prof <- mapvalues(d$coal.prof,
 t <- table(d$cyclef, d$coal.prof)
 round(t*100/rowSums(t),1)
 ## avg num coals by cycle
+
 aggregate(d$ncoal ~ d$cyclef, FUN = mean)
 
 #############
@@ -433,7 +434,7 @@ text(x = tx[4], y = .2, labels = c("MC"),  col = col.mc())
 text(x = tx[5], y = .2, labels = c("PVEM"), col = col.pvem())
 text(x = tx[6], y = .2, labels = c("PT"), col = col.pt())
 text(x = tx[7], y = .2, labels = c("Other"), col = col.oth())
-text(x = tx[8], y = .2, labels = c("Morena"), col = col.morena())
+text(x = tx[8], y = .2, labels = c("MORENA"), col = col.morena())
 dev.off()
 
 #######################################
@@ -761,7 +762,8 @@ allpts <- rbind(
     data.frame(date=date, point=d$morena, clr=col.morena(alpha=.05))
 )
 ##
-legend(x=16000, y=102, legend = c(c("Right (PAN)","PRI","Left (PRD)","Morena","Mov. Ciud.","Green (PVEM)","Others")), col = c(col.pan(),col.pri(),col.prd(),col.morena(),col.mc(),col.pvem(),col.oth()), lty = 1, lwd=1.5, bg = "white")
+legend(x=16600, y=102, legend = c(c("PAN","PRI","PRD","MORENA","MC","PVEM","Others")), col = c(col.pan(),col.pri(),col.prd(),col.morena(),col.mc(),col.pvem(),col.oth()), lty = 1, lwd=1.5, bg = "white")
+##legend(x=16000, y=102, legend = c(c("Right (PAN)","PRI","Left (PRD)","MORENA","Mov. Ciud.","Green (PVEM)","Others")), col = c(col.pan(),col.pri(),col.prd(),col.morena(),col.mc(),col.pvem(),col.oth()), lty = 1, lwd=1.5, bg = "white")
 #legend(x=15000, y=102, legend = c(c("Center-right (PAN)","PRI","Left (PRD)","Morena","Mov. Ciud.","Green (PVEM)","Others")), col = c(col.pan(),col.pri(),col.prd(),col.morena(),col.mc(),col.pvem(),col.oth()), lty = 1, lwd=1.5, bg = "white")
 ##
 ## add legend before points so the few points in region are visible
